@@ -1,0 +1,46 @@
+# OpenClaw workspace ignore file
+
+# OpenClaw internal
+.openclaw/
+*.openclaw
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Node.js (if using)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if using)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Backups
+*.bak
+*.backup
+*.old
